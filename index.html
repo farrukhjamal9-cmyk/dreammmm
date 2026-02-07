@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For Amna❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff9aa2, #ffc1cc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+  }
+
+  .container {
+    text-align: center;
+    color: white;
+    max-width: 90vw;
+    animation: fadeIn 1.8s ease;
+  }
+
+  .frame {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    padding: 6px;
+    margin: 0 auto 12px;
+    background: linear-gradient(45deg, #fff, #ff4d6d, #fff);
+    box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    animation: glow 2.5s infinite alternate;
+  }
+
+  .frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .heart-badge {
+    position: absolute;
+    bottom: -8px;
+    right: -8px;
+    background: #ff4d6d;
+    color: white;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    box-shadow: 0 0 12px rgba(255,77,109,0.8);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin: 5px 0;
+    animation: pulse 2s infinite;
+  }
+
+  .special-text {
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+
+  .question-text {
+    margin-top: 12px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #fff0f5;
+  }
+
+  button {
+    padding: 12px 26px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    margin: 12px 6px;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  #yesBtn { background: #ff6b81; color: white; }
+  #noBtn { background: #ff4757; color: white; }
+
+  .heart {
+    position: absolute;
+    color: rgba(255,255,255,0.7);
+    animation: floatUp 6s linear infinite;
+  }
+
+  @keyframes fadeIn { from { opacity:0; transform: scale(0.9);} to {opacity:1; transform: scale(1);} }
+  @keyframes pulse {0%{transform:scale(1);}50%{transform:scale(1.07);}100%{transform:scale(1);} }
+  @keyframes glow {from{box-shadow:0 0 15px rgba(255,255,255,0.4);}to{box-shadow:0 0 35px rgba(255,255,255,0.9);}}
+  @keyframes floatUp {from{transform:translateY(100vh) scale(0.8);opacity:1;}to{transform:translateY(-10vh) scale(1.2);opacity:0;}}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="frame">
+    <img src="https://i.postimg.cc/qRVh2wvV/Screenshot-2026-02-07-081043.jpg" alt="Amna ❤️">
+    <div class="heart-badge">❤️</div>
+  </div>
+
+  <h1>Amna ❤️</h1>
+  <p class="special-text">Just wanted you to know… you are my everything 🌸</p>
+  <p class="question-text">Will you be my Valentine forever? 💖</p>
+
+  <div>
+    <button id="yesBtn">YES 💕</button>
+    <button id="noBtn">NO 😅</button>
+  </div>
+</div>
+
+<script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (14 + Math.random() * 18) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 2) + "s";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),6000);
+  }
+  setInterval(createHeart,400);
+
+  const yesBtn=document.getElementById("yesBtn");
+  const noBtn=document.getElementById("noBtn");
+
+  yesBtn.addEventListener("click",()=>{window.location.href="https://love.tsonit.com/kajukatliii";});
+
+  noBtn.addEventListener("mouseenter",()=>moveNo(noBtn));
+  noBtn.addEventListener("click",()=>moveNo(noBtn));
+  noBtn.addEventListener("touchstart",(e)=>{e.preventDefault(); moveNo(noBtn);});
+
+  function moveNo(btn){
+    const msgs=["INVALID ❤️","Try again 😅","YES hi bolna hai 💖"];
+    btn.textContent=msgs[Math.floor(Math.random()*msgs.length)];
+    btn.style.position="absolute";
+    btn.style.left=Math.random()*(window.innerWidth-btn.offsetWidth)+"px";
+    btn.style.top=Math.random()*(window.innerHeight-btn.offsetHeight)+"px";
+  }
+</script>
+
+</body>
+</html>
